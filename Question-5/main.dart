@@ -15,7 +15,7 @@ class Student{
 
   }
 }
-
+ 
 void main(){
   Student student1 = Student("Amos M. Abdallah", "32575/T.2024", "BSc.ISM", 24);
 
@@ -30,3 +30,4 @@ for(Student student in students){
 }
 
 
+  
